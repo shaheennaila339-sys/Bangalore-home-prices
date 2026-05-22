@@ -1,1 +1,1 @@
-# Bangalore-house-price
+# Bangalore-home-prices
